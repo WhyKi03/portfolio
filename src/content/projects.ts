@@ -86,16 +86,4 @@ export const projects: Project[] = [
     tech: ["Java", "Spring Boot", "Vaadin", "H2", "ArchUnit"],
     links: {},
   },
-  {
-    slug: "discord-bots",
-    meta: { fr: "Perso", en: "Personal" },
-    title: { fr: "Bots Discord", en: "Discord bots" },
-    // À compléter : ce que font tes bots, avec quelles technos
-    description: {
-      fr: "Bots Discord pour mes serveurs. Description à compléter.",
-      en: "Discord bots for my servers. Description to be completed.",
-    },
-    tech: [],
-    links: {},
-  },
 ];
