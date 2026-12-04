@@ -27,8 +27,6 @@ const en: Dictionary = {
   },
   projects: {
     title: "Projects",
-    intro: "A selection of things I've built, solo or as a team.",
-    scrollHint: "Keep scrolling",
     code: "Code",
     demo: "Demo",
   },

@@ -25,8 +25,6 @@ const fr = {
   },
   projects: {
     title: "Projets",
-    intro: "Une sélection de ce que j'ai construit, seul ou en équipe.",
-    scrollHint: "Continue à défiler",
     code: "Code",
     demo: "Démo",
   },
