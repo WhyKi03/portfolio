@@ -4,6 +4,10 @@ export type Project = {
   slug: string;
   title: Record<Locale, string>;
   description: Record<Locale, string>;
+  /** Étiquette courte affichée en haut de la carte (type · année) */
+  meta: Record<Locale, string>;
+  /** Carte mise en avant (2 colonnes) */
+  featured?: boolean;
   tech: string[];
   links: { code?: string; demo?: string };
 };
@@ -13,6 +17,8 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "whykit",
+    meta: { fr: "Perso · 2026", en: "Personal · 2026" },
+    featured: true,
     title: { fr: "WhyKit", en: "WhyKit" },
     description: {
       fr: "Mon app d'outils perso, pensée pour le téléphone : ma journée, mes dépenses partagées entre amis et mes sessions de focus réunies sur un tableau de bord « Today ». Bilingue FR/EN, avec une CI complète et des tests navigateur qui incluent un audit d'accessibilité (WCAG 2.2 AA) de chaque écran.",
@@ -23,6 +29,8 @@ export const projects: Project[] = [
   },
   {
     slug: "homelab",
+    meta: { fr: "Perso · 2026", en: "Personal · 2026" },
+    featured: true,
     title: { fr: "Homelab", en: "Homelab" },
     description: {
       fr: "Mon serveur perso à la maison : virtualisation, une VM Docker pour mes apps, DNS filtrant pour tout le réseau, reverse proxy avec HTTPS automatique, tunnel Cloudflare et monitoring. Ce portfolio tourne dessus.",
@@ -33,6 +41,7 @@ export const projects: Project[] = [
   },
   {
     slug: "stage-flyx",
+    meta: { fr: "Stage · 2026", en: "Internship · 2026" },
     title: { fr: "Stage chez Flyx", en: "Internship at Flyx" },
     // Volontairement général : vérifier que l'entreprise est d'accord avant publication
     description: {
@@ -44,6 +53,7 @@ export const projects: Project[] = [
   },
   {
     slug: "ey-track",
+    meta: { fr: "Perso · 2025", en: "Personal · 2025" },
     title: { fr: "EY-Track", en: "EY-Track" },
     // À vérifier : "suivi d'objectifs" déduit du code (objectifs liés aux utilisateurs)
     description: {
@@ -55,6 +65,7 @@ export const projects: Project[] = [
   },
   {
     slug: "pas-cman",
+    meta: { fr: "Équipe de 5 · 2025", en: "Team of 5 · 2025" },
     title: { fr: "Pas-Cman", en: "Pas-Cman" },
     // À vérifier : répartition C / Rust
     description: {
@@ -66,6 +77,7 @@ export const projects: Project[] = [
   },
   {
     slug: "whyrox-blog",
+    meta: { fr: "Perso · en cours", en: "Personal · in progress" },
     title: { fr: "Blog (en cours)", en: "Blog (in progress)" },
     description: {
       fr: "Mon blog perso, en cours de construction, entièrement en Java : Spring Boot côté serveur et Vaadin pour l'interface, avec des tests d'architecture ArchUnit.",
@@ -76,6 +88,7 @@ export const projects: Project[] = [
   },
   {
     slug: "discord-bots",
+    meta: { fr: "Perso", en: "Personal" },
     title: { fr: "Bots Discord", en: "Discord bots" },
     // À compléter : ce que font tes bots, avec quelles technos
     description: {

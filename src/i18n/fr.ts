@@ -12,12 +12,16 @@ const fr = {
   },
   languageSwitch: { label: "English", ariaLabel: "Switch to English" },
   hero: {
+    eyebrow: "Portfolio · Développeur web",
+    roleLabel: "Ce que je fais",
+    pitchLabel: "En bref",
     greeting: "Salut, moi c'est",
     role: "Développeur React / Next.js & Java",
     pitch:
       "J'aime construire des applications web soignées, du front-end jusqu'au serveur qui les héberge.",
     ctaProjects: "Voir mes projets",
     cv: "Télécharger mon CV",
+    contact: "Me contacter",
   },
   projects: {
     title: "Projets",
@@ -45,10 +49,12 @@ const fr = {
   },
   contact: {
     title: "Contact",
+    big: "Parlons-en.",
     text: "Une question, une opportunité ou juste envie d'échanger ? Retrouve-moi ici :",
   },
   footer: {
     selfHosted: "Auto-hébergé sur mon homelab.",
+    backToTop: "Retour en haut",
   },
 };
 

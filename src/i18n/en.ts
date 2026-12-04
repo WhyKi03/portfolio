@@ -14,12 +14,16 @@ const en: Dictionary = {
   },
   languageSwitch: { label: "Français", ariaLabel: "Passer en français" },
   hero: {
+    eyebrow: "Portfolio · Web developer",
+    roleLabel: "What I do",
+    pitchLabel: "In short",
     greeting: "Hi, I'm",
     role: "React / Next.js & Java developer",
     pitch:
       "I enjoy building polished web apps, from the front-end all the way to the server that hosts them.",
     ctaProjects: "See my projects",
     cv: "Download my resume",
+    contact: "Get in touch",
   },
   projects: {
     title: "Projects",
@@ -47,10 +51,12 @@ const en: Dictionary = {
   },
   contact: {
     title: "Contact",
+    big: "Let's talk.",
     text: "A question, an opportunity or just want to chat? Find me here:",
   },
   footer: {
     selfHosted: "Self-hosted on my homelab.",
+    backToTop: "Back to top",
   },
 };
 
