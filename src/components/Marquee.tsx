@@ -1,11 +1,19 @@
-// Bandeau défilant pleine largeur (la 2e copie sert à boucler sans à-coup)
-export default function Marquee({ items }: { items: string[] }) {
+// Bande défilante (la 2e copie sert à boucler sans à-coup)
+export default function Marquee({
+  items,
+  reverse = false,
+  separatorClass = "text-star",
+}: {
+  items: string[];
+  reverse?: boolean;
+  separatorClass?: string;
+}) {
   const row = (hidden: boolean) => (
     <ul className="flex shrink-0 items-center" aria-hidden={hidden || undefined}>
       {items.map((item) => (
-        <li key={item} className="flex items-center whitespace-nowrap px-6 text-2xl font-medium tracking-tight md:text-3xl">
+        <li key={item} className="flex items-center whitespace-nowrap px-6 text-2xl font-semibold tracking-tight md:text-3xl">
           {item}
-          <span className="ml-12 text-star" aria-hidden>
+          <span className={`ml-12 ${separatorClass}`} aria-hidden>
             ✦
           </span>
         </li>
@@ -14,11 +22,9 @@ export default function Marquee({ items }: { items: string[] }) {
   );
 
   return (
-    <div className="overflow-hidden bg-accent-bg py-6 text-accent-fg">
-      <div className="animate-marquee flex w-max">
-        {row(false)}
-        {row(true)}
-      </div>
+    <div className={`${reverse ? "animate-marquee-reverse" : "animate-marquee"} flex w-max py-5`}>
+      {row(false)}
+      {row(true)}
     </div>
   );
 }

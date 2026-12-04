@@ -5,11 +5,14 @@ import type { Project } from "@/content/projects";
 export default function ProjectCard({
   project,
   index,
+  color,
   lang,
   t,
 }: {
   project: Project;
   index: number;
+  /** Couleur de la carte (ex. "var(--c-coral)") */
+  color: string;
   lang: Locale;
   t: Dictionary;
 }) {
@@ -18,19 +21,28 @@ export default function ProjectCard({
 
   return (
     <article
-      className={`group relative flex min-h-72 flex-col overflow-hidden rounded-3xl border p-6 transition duration-300 hover:-translate-y-1 hover:border-accent-bg hover:shadow-[0_20px_60px_-30px_var(--accent-bg)] lg:p-8 ${
-        project.featured ? "border-transparent bg-tint md:col-span-2" : "border-line bg-card"
+      data-tilt
+      data-featured={project.featured || undefined}
+      style={{ "--card-c": color } as React.CSSProperties}
+      className={`fx-card reveal group relative flex min-h-72 flex-col overflow-hidden rounded-3xl border p-6 lg:p-8 ${
+        project.featured ? "border-transparent md:col-span-2" : "border-line"
       }`}
     >
+      {/* Pastille de couleur du projet */}
+      <span
+        aria-hidden
+        className="absolute right-6 top-6 size-2.5 rounded-full lg:right-8 lg:top-8"
+        style={{ background: color, boxShadow: `0 0 18px 2px ${color}` }}
+      />
       {/* Grand numéro en filigrane */}
       <span
         aria-hidden
-        className="pointer-events-none absolute -bottom-8 -right-2 select-none font-mono text-[9rem] font-bold leading-none text-accent-bg/[0.08] transition group-hover:text-accent-bg/20"
+        className="fx-num pointer-events-none absolute -bottom-8 -right-2 select-none font-mono text-[9rem] font-bold leading-none"
       >
         {number}
       </span>
 
-      <div className="flex items-center justify-between font-mono text-xs uppercase tracking-widest text-muted">
+      <div className="flex items-center gap-4 pr-8 font-mono text-xs uppercase tracking-widest text-muted">
         <span className="text-accent">{number}</span>
         <span>{project.meta[lang]}</span>
       </div>
@@ -50,7 +62,7 @@ export default function ProjectCard({
             {project.tech.map((tech) => (
               <li
                 key={tech}
-                className={`rounded-full px-3 py-1 font-mono text-xs ${project.featured ? "bg-background/70 text-tint-fg" : "border border-line"}`}
+                className={`rounded-full px-3 py-1 font-mono text-xs ${project.featured ? "bg-background/70" : "border border-line bg-background/40"}`}
               >
                 {tech}
               </li>

@@ -52,6 +52,7 @@ const fr = {
     big: "Parlons-en.",
     text: "Une question, une opportunité ou juste envie d'échanger ? Retrouve-moi ici :",
   },
+  tape: ["Concevoir", "Coder", "Tester", "Livrer", "Auto-héberger", "Recommencer"],
   footer: {
     selfHosted: "Auto-hébergé sur mon homelab.",
     backToTop: "Retour en haut",

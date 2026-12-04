@@ -54,6 +54,7 @@ const en: Dictionary = {
     big: "Let's talk.",
     text: "A question, an opportunity or just want to chat? Find me here:",
   },
+  tape: ["Design", "Build", "Test", "Ship", "Self-host", "Repeat"],
   footer: {
     selfHosted: "Self-hosted on my homelab.",
     backToTop: "Back to top",
