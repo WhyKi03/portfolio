@@ -9,7 +9,18 @@ export type Project = {
 };
 
 // Ajoute / modifie tes projets ici. Les liens absents ne sont pas affichés.
+// Les dépôts privés n'ont pas de lien "Code" : en ajouter un si tu les rends publics.
 export const projects: Project[] = [
+  {
+    slug: "whykit",
+    title: { fr: "WhyKit", en: "WhyKit" },
+    description: {
+      fr: "Mon app d'outils perso, pensée pour le téléphone : ma journée, mes dépenses partagées entre amis et mes sessions de focus réunies sur un tableau de bord « Today ». Bilingue FR/EN, avec une CI complète et des tests navigateur qui incluent un audit d'accessibilité (WCAG 2.2 AA) de chaque écran.",
+      en: "My personal tools app, built phone-first: my day, money shared with friends and my focus sessions on a single “Today” dashboard. Bilingual EN/FR, with full CI and browser tests that include an accessibility audit (WCAG 2.2 AA) of every screen.",
+    },
+    tech: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS", "shadcn/ui", "Web Push", "Vitest", "Playwright", "Vercel"],
+    links: {},
+  },
   {
     slug: "homelab",
     title: { fr: "Homelab", en: "Homelab" },
@@ -21,25 +32,57 @@ export const projects: Project[] = [
     links: {},
   },
   {
-    slug: "whykit",
-    title: { fr: "WhyKit", en: "WhyKit" },
-    // À compléter : le problème, ce que fait l'app, ce que tu as appris
+    slug: "stage-flyx",
+    title: { fr: "Stage chez Flyx", en: "Internship at Flyx" },
+    // Volontairement général : vérifier que l'entreprise est d'accord avant publication
     description: {
-      fr: "Application web Next.js avec notifications push (Web Push) et base de données Supabase, testée avec Vitest et Playwright. Description à compléter.",
-      en: "Next.js web app with push notifications (Web Push) and a Supabase database, tested with Vitest and Playwright. Description to be completed.",
+      fr: "Stage (2026) au sein d'une équipe produit : développement sur une plateforme web et mobile, entre un back-end C# / .NET et des front-ends React et React Native.",
+      en: "Internship (2026) in a product team: development on a web and mobile platform, spanning a C# / .NET back-end and React and React Native front-ends.",
     },
-    tech: ["Next.js", "TypeScript", "Supabase", "Web Push", "Tailwind CSS", "shadcn/ui", "Zod", "Vitest", "Playwright"],
+    tech: ["C#", ".NET", "React", "React Native", "TypeScript"],
+    links: {},
+  },
+  {
+    slug: "ey-track",
+    title: { fr: "EY-Track", en: "EY-Track" },
+    // À vérifier : "suivi d'objectifs" déduit du code (objectifs liés aux utilisateurs)
+    description: {
+      fr: "Application web de suivi d'objectifs : API REST Spring Boot sécurisée par JWT et front React avec Material UI, sur PostgreSQL. Le tout conteneurisé avec Docker Compose derrière Nginx, avec des tests de bout en bout Playwright.",
+      en: "Goal-tracking web app: a Spring Boot REST API secured with JWT and a React front-end with Material UI, on PostgreSQL. Fully containerized with Docker Compose behind Nginx, with Playwright end-to-end tests.",
+    },
+    tech: ["Java", "Spring Boot", "Spring Security", "React", "Material UI", "PostgreSQL", "Docker", "Nginx", "Playwright"],
+    links: {},
+  },
+  {
+    slug: "pas-cman",
+    title: { fr: "Pas-Cman", en: "Pas-Cman" },
+    // À vérifier : répartition C / Rust
+    description: {
+      fr: "Projet d'équipe (5 personnes) : un jeu multijoueur inspiré de Pac-Man. Serveur et clients en C sous Linux (sockets, processus, IPC) et rendu du jeu en Rust avec une architecture ECS.",
+      en: "Team project (5 people): a multiplayer game inspired by Pac-Man. Server and clients written in C on Linux (sockets, processes, IPC), with the game rendered in Rust using an ECS architecture.",
+    },
+    tech: ["C", "Linux", "Sockets / IPC", "Rust", "Legion (ECS)", "bracket-lib"],
+    links: {},
+  },
+  {
+    slug: "whyrox-blog",
+    title: { fr: "Blog (en cours)", en: "Blog (in progress)" },
+    description: {
+      fr: "Mon blog perso, en cours de construction, entièrement en Java : Spring Boot côté serveur et Vaadin pour l'interface, avec des tests d'architecture ArchUnit.",
+      en: "My personal blog, work in progress, built entirely in Java: Spring Boot on the server and Vaadin for the UI, with ArchUnit architecture tests.",
+    },
+    tech: ["Java", "Spring Boot", "Vaadin", "H2", "ArchUnit"],
     links: {},
   },
   {
     slug: "discord-bots",
     title: { fr: "Bots Discord", en: "Discord bots" },
-    // À compléter : ce que font tes bots, pour quels serveurs
+    // À compléter : ce que font tes bots, avec quelles technos
     description: {
       fr: "Bots Discord pour mes serveurs. Description à compléter.",
       en: "Discord bots for my servers. Description to be completed.",
     },
-    tech: [], // à compléter
+    tech: [],
     links: {},
   },
 ];
