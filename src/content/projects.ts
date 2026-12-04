@@ -43,7 +43,6 @@ export const projects: Project[] = [
     slug: "stage-flyx",
     meta: { fr: "Stage · 2026", en: "Internship · 2026" },
     title: { fr: "Stage chez Flyx", en: "Internship at Flyx" },
-    // Volontairement général : vérifier que l'entreprise est d'accord avant publication
     description: {
       fr: "Stage (2026) au sein d'une équipe produit : développement sur une plateforme web et mobile, entre un back-end C# / .NET et des front-ends React et React Native.",
       en: "Internship (2026) in a product team: development on a web and mobile platform, spanning a C# / .NET back-end and React and React Native front-ends.",
@@ -55,7 +54,6 @@ export const projects: Project[] = [
     slug: "ey-track",
     meta: { fr: "Perso · 2025", en: "Personal · 2025" },
     title: { fr: "EY-Track", en: "EY-Track" },
-    // À vérifier : "suivi d'objectifs" déduit du code (objectifs liés aux utilisateurs)
     description: {
       fr: "Application web de suivi d'objectifs : API REST Spring Boot sécurisée par JWT et front React avec Material UI, sur PostgreSQL. Le tout conteneurisé avec Docker Compose derrière Nginx, avec des tests de bout en bout Playwright.",
       en: "Goal-tracking web app: a Spring Boot REST API secured with JWT and a React front-end with Material UI, on PostgreSQL. Fully containerized with Docker Compose behind Nginx, with Playwright end-to-end tests.",
@@ -67,7 +65,6 @@ export const projects: Project[] = [
     slug: "pas-cman",
     meta: { fr: "Équipe de 5 · 2025", en: "Team of 5 · 2025" },
     title: { fr: "Pas-Cman", en: "Pas-Cman" },
-    // À vérifier : répartition C / Rust
     description: {
       fr: "Projet d'équipe (5 personnes) : un jeu multijoueur inspiré de Pac-Man. Serveur et clients en C sous Linux (sockets, processus, IPC) et rendu du jeu en Rust avec une architecture ECS.",
       en: "Team project (5 people): a multiplayer game inspired by Pac-Man. Server and clients written in C on Linux (sockets, processes, IPC), with the game rendered in Rust using an ECS architecture.",
