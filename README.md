@@ -1,29 +1,29 @@
 # Portfolio
 
-Portfolio bilingue (FR / EN) en Next.js, exporté en **site statique** et auto-hébergé sur mon homelab.
+Bilingual (FR / EN) portfolio built with Next.js, exported as a **static site** and self-hosted on my homelab.
 
-## Développer
+## Development
 
 ```bash
 npm install
-npm run dev     # http://localhost:3000 (redirige vers /fr/ ou /en/)
+npm run dev     # http://localhost:3000 (redirects to /fr/ or /en/)
 npm run lint
-npm run build   # génère le site statique dans out/
+npm run build   # generates the static site in out/
 ```
 
-## Où modifier quoi
+## Where to edit what
 
-| Quoi | Fichier |
+| What | File |
 |---|---|
-| Nom, liens (GitHub, LinkedIn, CV), compétences | `src/content/site.ts` |
-| Projets (titre, description FR/EN, technos, liens) | `src/content/projects.ts` |
-| Textes de l'interface FR / EN | `src/i18n/fr.ts`, `src/i18n/en.ts` |
-| Mise en page | `src/app/[lang]/page.tsx`, `src/components/` |
+| Name, links (GitHub, LinkedIn, CV), skills | `src/content/site.ts` |
+| Projects (title, FR/EN description, tech, links) | `src/content/projects.ts` |
+| FR / EN UI strings | `src/i18n/fr.ts`, `src/i18n/en.ts` |
+| Layout | `src/app/[lang]/page.tsx`, `src/components/` |
 
-`en.ts` est typé sur `fr.ts` : si une traduction manque, TypeScript le signale.
+`en.ts` is typed against `fr.ts`: if a translation is missing, TypeScript reports it.
 
-## Contraintes du mode statique
+## Static export constraints
 
-`output: "export"` dans `next.config.ts` : pas de routes API, Server Actions, middleware/proxy,
-ni d'optimisation d'images côté serveur (`images.unoptimized`). Voir
+`output: "export"` in `next.config.ts`: no API routes, Server Actions, middleware/proxy,
+or server-side image optimization (`images.unoptimized`). See
 `node_modules/next/dist/docs/app/guides/static-exports.md`.
